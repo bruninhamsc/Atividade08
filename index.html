@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>DevConnect</h1>
+    
+    <p>Cadastre-se para para participar de projetos e oportunidades na área de desenvolvimento de sistemas.</p>
+    
+    <form action="/enviar-dados" method="post">
+        <fieldset>
+            <legend>Informações Pessoais</legend>
+            
+            <label for="nome">Nome completo:</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+            <p></p><br>
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" placeholder="seuemail@gmail.com.br" required>
+            <p></p><br>
+
+            <label for="senha">Senha:</label>
+            <input type="password" id="senha" name="senha" required>
+            <p></p><br>
+
+            <label for="idade">Idade:</label>
+            <input type="number" id="idade" name="idade" min="18" max="99">
+            <p></p><br>
+
+            <label for="data-nascimento">Data de Nascimento:</label>
+            <input type="date" id="data-nascimento" name="data-nascimento">
+            <p></p><br>
+
+            <label for="genero">Gênero:</label>
+            <select name="genero" id="genero">
+                <option value="selecione">Selecione</option>
+                <option value="masculino">Masculino</option>
+                <option value="feminino">Feminino</option>
+                <option value="Outro">Outro</option>
+                <option value="Prefiro_nao_dizer">Prefiro nao dizer</option>
+            </select>
+        </fieldset>
+
+        <fieldset>
+            <legend>Informações Profissionais</legend>
+
+            <label for="linguagem">Linguagem de programação favorita:</label>
+            <input type="text" name="linguagem" id="linguagem" list="linguagens">
+            <datalist>
+                <option value="HTML"></option>
+                <option value="CSS"></option>
+                <option value="JavaScript"></option>
+                <option value="Python"></option>
+                <option value="Java"></option>
+            </datalist>
+            <p></p><br>
+
+            <label for="conhecimento">Nível de conhecimento:</label>
+            <select name="conhecimento" id="conhecimento">
+                <option value="selecione">Selecione</option>
+                <option value="basico">Básico</option>
+                <option value="intermedio">Intermédio</option>
+                <option value="intermedio_superior">Intermédio Superior</option>
+                <option value="avançado">Avançado</option>
+            </select>
+            <p></p><br>
+
+            <label for="bio">Fale sobre sua experiência:</label>
+            <textarea id="bio" name="bio" rows="3" placeholder="Conte um pouco sobre sua experiência com tecnologia...">
+            </textarea>
+        </fieldset>
+
+        <fieldset>
+            <legend>Preferências de Contato</legend>
+
+            <label for="hora-cadastro">Melhor horário para contato:</label>
+                <input type="time" id="hora-cadastro" name="hora-cadastro">
+                <p></p><br>
+            <label for="data-projeto">Data disponível para iniciar um projeto:</label>
+            <input type="date" id="data-projeto" name="data-projeto">
+        </fieldset>
+
+        <fieldset>
+            <details>
+                <legend>Informações Adicionais</legend>
+                <summary>O que é a DevConnect?</summary>
+                    <p>Um formulário HTML é utilizado para coletar informações dos usuários e enviá-las para um servidor.</p>
+            </details>
+            
+            
+        </fieldset>
+    </form>
+</body>
+</html>
